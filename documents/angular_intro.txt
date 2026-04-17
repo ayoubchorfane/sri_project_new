@@ -1,0 +1,1 @@
+Le framework Angular permet de bâtir des interfaces web dynamiques avec des composants et des services.

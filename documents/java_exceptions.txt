@@ -1,0 +1,1 @@
+La gestion des exceptions en Java utilise les blocs try-catch pour capturer les erreurs d'exécution.

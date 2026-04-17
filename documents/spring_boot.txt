@@ -1,0 +1,1 @@
+Spring Boot facilite la création d'applications Java robustes avec l'injection de dépendances et les annotations.

@@ -1,0 +1,1 @@
+La bibliothèque Tkinter en Python est utilisée pour développer des interfaces graphiques de bureau simples.

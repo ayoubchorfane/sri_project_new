@@ -1,0 +1,2400 @@
+{
+  "index_inverse": {
+    "algorithme": {
+      "algorithmes_tri.txt": 0.13749455568638963,
+      "introduction_ia.txt": 0.051119770703914096,
+      "machine_learning.txt": 0.14499425872382904
+    },
+    "tri": {
+      "algorithmes_tri.txt": 0.28891166010029984
+    },
+    "complex": {
+      "algorithmes_tri.txt": 0.23112932808023984
+    },
+    "algorithm": {
+      "algorithmes_tri.txt": 0.11556466404011992
+    },
+    "organisent": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "élé": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "collec": {
+      "algorithmes_tri.txt": 0.11556466404011992
+    },
+    "selon": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "ordre": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "défini": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "bulle": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "temporelle": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "adapté": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "petite": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "rapide": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "quicksort": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "moyenne": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "log": {
+      "algorithmes_tri.txt": 0.10158310858811426,
+      "introduction_ia.txt": 0.05665211825106373
+    },
+    "utilisé": {
+      "algorithmes_tri.txt": 0.05079155429405713,
+      "bases_de_donnees.txt": 0.054553891649172466
+    },
+    "prat": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "fusion": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "mergesort": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "stable": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "garantit": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "pire": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "cas": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "structure": {
+      "algorithmes_tri.txt": 0.04583151856212987,
+      "cours_developpement_web.html": 0.08055236595768281,
+      "machine_learning.txt": 0.04833141957460968
+    },
+    "donnée": {
+      "algorithmes_tri.txt": 0.026889927378196943,
+      "api_rest.txt": 0.11997044522580175,
+      "article_securite.html": 0.05377985475639389,
+      "bases_de_donnees.txt": 0.17329064310393585,
+      "developpement_web.txt": 0.05198719293118075,
+      "introduction_ia.txt": 0.029992611306450437,
+      "machine_learning.txt": 0.08506995206920487,
+      "python_programming.txt": 0.05885342595982727,
+      "rapport_base_donnees.html": 0.19495197349192783,
+      "reseaux_informatiques.txt": 0.029426712979913634,
+      "securite_informatique.txt": 0.05377985475639389
+    },
+    "comme": {
+      "algorithmes_tri.txt": 0.03618297049427776,
+      "api_rest.txt": 0.16143171451293153,
+      "bases_de_donnees.txt": 0.03886319053089093,
+      "machine_learning.txt": 0.03815658706669291,
+      "python_programming.txt": 0.03959645827675679,
+      "rapport_base_donnees.html": 0.06558163402087844
+    },
+    "arbre": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "binaire": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "recherche": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "permettent": {
+      "algorithmes_tri.txt": 0.03618297049427776,
+      "bases_de_donnees.txt": 0.03886319053089093,
+      "developpement_web.txt": 0.03497687147780183,
+      "introduction_ia.txt": 0.040357928628232884,
+      "python_programming.txt": 0.03959645827675679,
+      "reseaux_informatiques.txt": 0.07919291655351358
+    },
+    "opéra": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "efficace": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "mesure": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "efficac": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "temp": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "espace": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "mémoire": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "not": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "big": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "permet": {
+      "algorithmes_tri.txt": 0.03388070510419978,
+      "angular_intro.txt": 0.21834232178262078,
+      "developpement_web.txt": 0.032751348267393114,
+      "documentation_api.html": 0.07860323584174349,
+      "fiche_methode_agile.html": 0.061408778001362095,
+      "machine_learning.txt": 0.0714574871288577,
+      "reseaux_informatiques.txt": 0.03707699803855825
+    },
+    "comparer": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "indépendam": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "matériel": {
+      "algorithmes_tri.txt": 0.05778233202005996
+    },
+    "framework": {
+      "angular_intro.txt": 0.2705649472543692,
+      "developpement_web.txt": 0.08116948417631076,
+      "fiche_methode_agile.html": 0.07609639141529134,
+      "python_programming.txt": 0.04594499104319477
+    },
+    "angular": {
+      "angular_intro.txt": 0.29535867517817027,
+      "cours_developpement_web.html": 0.08055236595768281,
+      "developpement_web.txt": 0.04430380127672554
+    },
+    "bâtir": {
+      "angular_intro.txt": 0.37237502857371974
+    },
+    "interface": {
+      "angular_intro.txt": 0.29535867517817027,
+      "developpement_web.txt": 0.04430380127672554,
+      "python_tkinter.txt": 0.29535867517817027
+    },
+    "web": {
+      "angular_intro.txt": 0.23317914318534555,
+      "article_securite.html": 0.07236594098855552,
+      "cours_developpement_web.html": 0.19078293533346455,
+      "developpement_web.txt": 0.10493061443340551,
+      "reseaux_informatiques.txt": 0.03959645827675679,
+      "securite_informatique.txt": 0.03618297049427776
+    },
+    "dynam": {
+      "angular_intro.txt": 0.37237502857371974
+    },
+    "composant": {
+      "angular_intro.txt": 0.37237502857371974
+    },
+    "service": {
+      "angular_intro.txt": 0.37237502857371974
+    },
+    "api": {
+      "api_rest.txt": 0.20447908281565638,
+      "developpement_web.txt": 0.04430380127672554,
+      "documentation_api.html": 0.31898736919242393
+    },
+    "rest": {
+      "api_rest.txt": 0.20447908281565638,
+      "developpement_web.txt": 0.04430380127672554,
+      "documentation_api.html": 0.10632912306414131
+    },
+    "utilise": {
+      "api_rest.txt": 0.17328945911502833,
+      "developpement_web.txt": 0.0375460494749228,
+      "java_exceptions.txt": 0.22527629684953682,
+      "machine_learning.txt": 0.04095932669991578,
+      "securite_informatique.txt": 0.07768148167225407
+    },
+    "méthode": {
+      "api_rest.txt": 0.18731419425302484,
+      "documentation_api.html": 0.09740338101157292,
+      "fiche_methode_agile.html": 0.07609639141529134,
+      "machine_learning.txt": 0.044274264096169504
+    },
+    "http": {
+      "api_rest.txt": 0.18731419425302484,
+      "cours_developpement_web.html": 0.07379044016028252,
+      "documentation_api.html": 0.09740338101157292,
+      "reseaux_informatiques.txt": 0.09188998208638954
+    },
+    "get": {
+      "api_rest.txt": 0.2577980967048829
+    },
+    "post": {
+      "api_rest.txt": 0.2577980967048829
+    },
+    "put": {
+      "api_rest.txt": 0.2577980967048829
+    },
+    "delete": {
+      "api_rest.txt": 0.2577980967048829
+    },
+    "échanger": {
+      "api_rest.txt": 0.2577980967048829
+    },
+    "json": {
+      "api_rest.txt": 0.2577980967048829
+    },
+    "cyber": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "sécur": {
+      "article_securite.html": 0.1833260742485195,
+      "reseaux_informatiques.txt": 0.05015524672836854,
+      "securite_informatique.txt": 0.1833260742485195
+    },
+    "protec": {
+      "article_securite.html": 0.10158310858811426,
+      "securite_informatique.txt": 0.05079155429405713
+    },
+    "devenue": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "prior": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "entreprise": {
+      "article_securite.html": 0.10158310858811426,
+      "bases_de_donnees.txt": 0.054553891649172466
+    },
+    "tunisie": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "monde": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "attaque": {
+      "article_securite.html": 0.10158310858811426,
+      "securite_informatique.txt": 0.10158310858811426
+    },
+    "type": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "sql": {
+      "article_securite.html": 0.08396843190652838,
+      "bases_de_donnees.txt": 0.0450941578757282,
+      "rapport_base_donnees.html": 0.07609639141529134,
+      "securite_informatique.txt": 0.04198421595326419
+    },
+    "injec": {
+      "article_securite.html": 0.09166303712425974,
+      "securite_informatique.txt": 0.04583151856212987,
+      "spring_boot.txt": 0.26582280766035327
+    },
+    "cros": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "site": {
+      "article_securite.html": 0.10158310858811426,
+      "developpement_web.txt": 0.04909850248425522
+    },
+    "script": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "xss": {
+      "article_securite.html": 0.10158310858811426,
+      "securite_informatique.txt": 0.05079155429405713
+    },
+    "restent": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "menace": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "majeure": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "applica": {
+      "article_securite.html": 0.08396843190652838,
+      "developpement_web.txt": 0.08116948417631076,
+      "securite_informatique.txt": 0.04198421595326419,
+      "spring_boot.txt": 0.2435084525289323
+    },
+    "mal": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "sécurisée": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "aut": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "expert": {
+      "article_securite.html": 0.10158310858811426,
+      "introduction_ia.txt": 0.05665211825106373
+    },
+    "isi": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "kef": {
+      "article_securite.html": 0.11556466404011992
+    },
+    "système": {
+      "bases_de_donnees.txt": 0.03886319053089093,
+      "git_version.txt": 0.23317914318534555,
+      "introduction_ia.txt": 0.040357928628232884,
+      "machine_learning.txt": 0.03815658706669291,
+      "rapport_base_donnees.html": 0.06558163402087844,
+      "securite_informatique.txt": 0.03618297049427776
+    },
+    "ges": {
+      "bases_de_donnees.txt": 0.0450941578757282,
+      "developpement_web.txt": 0.04058474208815538,
+      "java_exceptions.txt": 0.2435084525289323,
+      "rapport_base_donnees.html": 0.15219278283058268
+    },
+    "base": {
+      "bases_de_donnees.txt": 0.1803766315029128,
+      "developpement_web.txt": 0.04058474208815538,
+      "rapport_base_donnees.html": 0.15219278283058268,
+      "reseaux_informatiques.txt": 0.04594499104319477
+    },
+    "relationnelle": {
+      "bases_de_donnees.txt": 0.09845289172605676,
+      "developpement_web.txt": 0.04430380127672554,
+      "rapport_base_donnees.html": 0.0830696273938604
+    },
+    "utilisent": {
+      "bases_de_donnees.txt": 0.03886319053089093,
+      "introduction_ia.txt": 0.040357928628232884,
+      "machine_learning.txt": 0.03815658706669291,
+      "python_programming.txt": 0.03959645827675679,
+      "rapport_base_donnees.html": 0.06558163402087844,
+      "reseaux_informatiques.txt": 0.03959645827675679
+    },
+    "stocker": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "interroger": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "structurée": {
+      "bases_de_donnees.txt": 0.054553891649172466,
+      "rapport_base_donnees.html": 0.09205969215797855
+    },
+    "mysql": {
+      "bases_de_donnees.txt": 0.054553891649172466,
+      "rapport_base_donnees.html": 0.09205969215797855
+    },
+    "postgresql": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "oracle": {
+      "bases_de_donnees.txt": 0.054553891649172466,
+      "rapport_base_donnees.html": 0.09205969215797855
+    },
+    "sgbd": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "populaire": {
+      "bases_de_donnees.txt": 0.04922644586302838,
+      "machine_learning.txt": 0.04833141957460968,
+      "python_programming.txt": 0.05015524672836854
+    },
+    "nosql": {
+      "bases_de_donnees.txt": 0.04922644586302838,
+      "developpement_web.txt": 0.04430380127672554,
+      "rapport_base_donnees.html": 0.0830696273938604
+    },
+    "mongodb": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "redi": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "offrent": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "flexibil": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "scalabil": {
+      "bases_de_donnees.txt": 0.04922644586302838,
+      "developpement_web.txt": 0.04430380127672554,
+      "rapport_base_donnees.html": 0.0830696273938604
+    },
+    "grande": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "volumétrie": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "transac": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "acid": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "garantissent": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "cohérence": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "intégr": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "index": {
+      "bases_de_donnees.txt": 0.054553891649172466,
+      "rapport_base_donnees.html": 0.09205969215797855
+    },
+    "améliore": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "considérable": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "perform": {
+      "bases_de_donnees.txt": 0.04922644586302838,
+      "developpement_web.txt": 0.04430380127672554,
+      "machine_learning.txt": 0.04833141957460968
+    },
+    "requête": {
+      "bases_de_donnees.txt": 0.054553891649172466,
+      "rapport_base_donnees.html": 0.09205969215797855
+    },
+    "normalis": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "réduit": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "redond": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "jointure": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "combiner": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "provenant": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "plusi": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "table": {
+      "bases_de_donnees.txt": 0.06206250476228662
+    },
+    "cour": {
+      "cours_developpement_web.html": 0.10155682597465084
+    },
+    "développe": {
+      "cours_developpement_web.html": 0.22137132048084754,
+      "developpement_web.txt": 0.12175422626446615,
+      "fiche_methode_agile.html": 0.07609639141529134,
+      "python_programming.txt": 0.04594499104319477
+    },
+    "introduc": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "introduction_ia.txt": 0.05665211825106373
+    },
+    "repose": {
+      "cours_developpement_web.html": 0.10155682597465084
+    },
+    "troi": {
+      "cours_developpement_web.html": 0.10155682597465084
+    },
+    "pilier": {
+      "cours_developpement_web.html": 0.10155682597465084
+    },
+    "html": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "developpement_web.txt": 0.04909850248425522
+    },
+    "css": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "developpement_web.txt": 0.04909850248425522
+    },
+    "style": {
+      "cours_developpement_web.html": 0.10155682597465084
+    },
+    "javascript": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "developpement_web.txt": 0.09819700496851044
+    },
+    "interactiv": {
+      "cours_developpement_web.html": 0.10155682597465084
+    },
+    "frontend": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "developpement_web.txt": 0.09819700496851044
+    },
+    "react": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "developpement_web.txt": 0.04909850248425522
+    },
+    "vue": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "developpement_web.txt": 0.04909850248425522
+    },
+    "backend": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "developpement_web.txt": 0.04909850248425522
+    },
+    "node": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "developpement_web.txt": 0.04909850248425522
+    },
+    "spr": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "spring_boot.txt": 0.29459101490553136
+    },
+    "boot": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "spring_boot.txt": 0.29459101490553136
+    },
+    "php": {
+      "cours_developpement_web.html": 0.10155682597465084
+    },
+    "bon": {
+      "cours_developpement_web.html": 0.10155682597465084
+    },
+    "développ": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "git_version.txt": 0.3273233498950348
+    },
+    "doit": {
+      "cours_developpement_web.html": 0.10155682597465084
+    },
+    "maîtriser": {
+      "cours_developpement_web.html": 0.10155682597465084
+    },
+    "protocole": {
+      "cours_developpement_web.html": 0.08927000451682768,
+      "reseaux_informatiques.txt": 0.11116642071906843
+    },
+    "navigat": {
+      "cours_developpement_web.html": 0.10155682597465084
+    },
+    "moderne": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "créer": {
+      "developpement_web.txt": 0.04430380127672554,
+      "introduction_ia.txt": 0.051119770703914096,
+      "python_programming.txt": 0.05015524672836854
+    },
+    "interactif": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "responsif": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "facilitent": {
+      "developpement_web.txt": 0.11171250857211591
+    },
+    "utilisat": {
+      "developpement_web.txt": 0.04909850248425522,
+      "securite_informatique.txt": 0.05079155429405713
+    },
+    "complexe": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "utiliser": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "côté": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "serv": {
+      "developpement_web.txt": 0.04909850248425522,
+      "documentation_api.html": 0.23567281192442507
+    },
+    "élevée": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "graphql": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "communic": {
+      "developpement_web.txt": 0.04430380127672554,
+      "documentation_api.html": 0.10632912306414131,
+      "reseaux_informatiques.txt": 0.10031049345673708
+    },
+    "git": {
+      "developpement_web.txt": 0.04909850248425522,
+      "git_version.txt": 0.3273233498950348
+    },
+    "essentiel": {
+      "developpement_web.txt": 0.04909850248425522,
+      "git_version.txt": 0.3273233498950348
+    },
+    "version": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "code": {
+      "developpement_web.txt": 0.04430380127672554,
+      "documentation_api.html": 0.10632912306414131,
+      "git_version.txt": 0.29535867517817027
+    },
+    "source": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "équipe": {
+      "developpement_web.txt": 0.04909850248425522,
+      "fiche_methode_agile.html": 0.09205969215797855
+    },
+    "docker": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "kubernete": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "déploie": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "stockent": {
+      "developpement_web.txt": 0.055856254286057956
+    },
+    "document": {
+      "documentation_api.html": 0.1340550102865391
+    },
+    "guide": {
+      "documentation_api.html": 0.11783640596221254,
+      "python_programming.txt": 0.055583210359534216
+    },
+    "restful": {
+      "documentation_api.html": 0.1340550102865391
+    },
+    "client": {
+      "documentation_api.html": 0.1340550102865391
+    },
+    "via": {
+      "documentation_api.html": 0.1340550102865391
+    },
+    "standard": {
+      "documentation_api.html": 0.1340550102865391
+    },
+    "réponse": {
+      "documentation_api.html": 0.1340550102865391
+    },
+    "courant": {
+      "documentation_api.html": 0.1340550102865391
+    },
+    "succè": {
+      "documentation_api.html": 0.1340550102865391
+    },
+    "ressource": {
+      "documentation_api.html": 0.1340550102865391
+    },
+    "non": {
+      "documentation_api.html": 0.10632912306414131,
+      "machine_learning.txt": 0.04833141957460968,
+      "rapport_base_donnees.html": 0.0830696273938604
+    },
+    "trouvée": {
+      "documentation_api.html": 0.1340550102865391
+    },
+    "err": {
+      "documentation_api.html": 0.11783640596221254,
+      "java_exceptions.txt": 0.29459101490553136
+    },
+    "interne": {
+      "documentation_api.html": 0.1340550102865391
+    },
+    "body": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "font": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "family": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "san": {
+      "fiche_methode_agile.html": 0.09205969215797855,
+      "introduction_ia.txt": 0.05665211825106373
+    },
+    "serif": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "méthodologie": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "scrum": {
+      "fiche_methode_agile.html": 0.31419143035907604
+    },
+    "agile": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "organise": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "travail": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "cycle": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "appelé": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "sprint": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "rôle": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "principaal": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "product": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "owner": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "master": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "réunion": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "quotidienne": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "daily": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "stand": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "synchroniser": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "avance": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "projet": {
+      "fiche_methode_agile.html": 0.10473047678635868
+    },
+    "contrôle": {
+      "git_version.txt": 0.3273233498950348,
+      "reseaux_informatiques.txt": 0.055583210359534216
+    },
+    "ver": {
+      "git_version.txt": 0.37237502857371974
+    },
+    "collabor": {
+      "git_version.txt": 0.37237502857371974
+    },
+    "suivi": {
+      "git_version.txt": 0.37237502857371974
+    },
+    "intelligence": {
+      "introduction_ia.txt": 0.16995635475319118,
+      "machine_learning.txt": 0.053562002710096604
+    },
+    "artificielle": {
+      "introduction_ia.txt": 0.11330423650212745,
+      "machine_learning.txt": 0.053562002710096604
+    },
+    "domaine": {
+      "introduction_ia.txt": 0.16995635475319118,
+      "reseaux_informatiques.txt": 0.055583210359534216
+    },
+    "informat": {
+      "introduction_ia.txt": 0.051119770703914096,
+      "reseaux_informatiques.txt": 0.10031049345673708,
+      "securite_informatique.txt": 0.09166303712425974
+    },
+    "vise": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "machine": {
+      "introduction_ia.txt": 0.10223954140782819,
+      "machine_learning.txt": 0.09666283914921936,
+      "python_programming.txt": 0.05015524672836854
+    },
+    "capable": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "simuler": {
+      "introduction_ia.txt": 0.12889904835244145
+    },
+    "humaine": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "learn": {
+      "introduction_ia.txt": 0.10223954140782819,
+      "machine_learning.txt": 0.09666283914921936,
+      "python_programming.txt": 0.15046574018510564
+    },
+    "deep": {
+      "introduction_ia.txt": 0.05665211825106373,
+      "python_programming.txt": 0.055583210359534216
+    },
+    "réseaal": {
+      "introduction_ia.txt": 0.051119770703914096,
+      "machine_learning.txt": 0.04833141957460968,
+      "reseaux_informatiques.txt": 0.20062098691347416
+    },
+    "neurone": {
+      "introduction_ia.txt": 0.05665211825106373,
+      "machine_learning.txt": 0.053562002710096604
+    },
+    "artificiel": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "inspirent": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "cerveau": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "humain": {
+      "introduction_ia.txt": 0.12889904835244145
+    },
+    "utilisée": {
+      "introduction_ia.txt": 0.05665211825106373,
+      "python_tkinter.txt": 0.3273233498950348
+    },
+    "nombreal": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "santé": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "transport": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "fin": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "éduc": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "loisir": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "apprentiss": {
+      "introduction_ia.txt": 0.051119770703914096,
+      "machine_learning.txt": 0.04833141957460968,
+      "python_programming.txt": 0.05015524672836854
+    },
+    "automat": {
+      "introduction_ia.txt": 0.05665211825106373,
+      "python_programming.txt": 0.055583210359534216
+    },
+    "ordinat": {
+      "introduction_ia.txt": 0.05665211825106373,
+      "reseaux_informatiques.txt": 0.055583210359534216
+    },
+    "apprendre": {
+      "introduction_ia.txt": 0.05665211825106373,
+      "machine_learning.txt": 0.053562002710096604
+    },
+    "partir": {
+      "introduction_ia.txt": 0.05665211825106373,
+      "machine_learning.txt": 0.053562002710096604
+    },
+    "explicite": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "programmé": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "règle": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "raisonne": {
+      "introduction_ia.txt": 0.06444952417622073
+    },
+    "excep": {
+      "java_exceptions.txt": 0.3351375257163478
+    },
+    "java": {
+      "java_exceptions.txt": 0.26582280766035327,
+      "java_poo.txt": 0.29535867517817027,
+      "spring_boot.txt": 0.26582280766035327
+    },
+    "bloc": {
+      "java_exceptions.txt": 0.3351375257163478
+    },
+    "try": {
+      "java_exceptions.txt": 0.3351375257163478
+    },
+    "catch": {
+      "java_exceptions.txt": 0.3351375257163478
+    },
+    "capturer": {
+      "java_exceptions.txt": 0.3351375257163478
+    },
+    "exécu": {
+      "java_exceptions.txt": 0.3351375257163478
+    },
+    "concept": {
+      "java_poo.txt": 0.37237502857371974
+    },
+    "programm": {
+      "java_poo.txt": 0.3273233498950348,
+      "python_programming.txt": 0.11116642071906843
+    },
+    "orientée": {
+      "java_poo.txt": 0.3273233498950348,
+      "python_programming.txt": 0.055583210359534216
+    },
+    "objet": {
+      "java_poo.txt": 0.3273233498950348,
+      "python_programming.txt": 0.055583210359534216
+    },
+    "incluent": {
+      "java_poo.txt": 0.37237502857371974
+    },
+    "hérit": {
+      "java_poo.txt": 0.37237502857371974
+    },
+    "encapsul": {
+      "java_poo.txt": 0.37237502857371974
+    },
+    "polymorph": {
+      "java_poo.txt": 0.37237502857371974
+    },
+    "branche": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "automatique": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "supervisé": {
+      "machine_learning.txt": 0.121868191169581
+    },
+    "étiquetée": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "entraîne": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "découvrent": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "cachée": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "classific": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "régres": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "cluster": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "tâche": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "fondamentale": {
+      "machine_learning.txt": 0.053562002710096604,
+      "reseaux_informatiques.txt": 0.055583210359534216
+    },
+    "forêt": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "aléatoire": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "svm": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "évalu": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "modèle": {
+      "machine_learning.txt": 0.10712400542019321,
+      "python_programming.txt": 0.055583210359534216
+    },
+    "métr": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "préci": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "rappel": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "score": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "valid": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "croisée": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "estimer": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "réelle": {
+      "machine_learning.txt": 0.0609340955847905
+    },
+    "complet": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "python": {
+      "python_programming.txt": 0.2779160517976711,
+      "python_tkinter.txt": 0.3273233498950348
+    },
+    "data": {
+      "python_programming.txt": 0.12646699083635765
+    },
+    "science": {
+      "python_programming.txt": 0.12646699083635765
+    },
+    "lang": {
+      "python_programming.txt": 0.055583210359534216,
+      "rapport_base_donnees.html": 0.09205969215797855
+    },
+    "puissant": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "bibliothèque": {
+      "python_programming.txt": 0.055583210359534216,
+      "python_tkinter.txt": 0.3273233498950348
+    },
+    "numpy": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "panda": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "scikit": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "essentielle": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "simple": {
+      "python_programming.txt": 0.055583210359534216,
+      "python_tkinter.txt": 0.3273233498950348
+    },
+    "lisible": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "portable": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "supporte": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "fonctionnelle": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "scientist": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "analyse": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "visualis": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "tensorflow": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "pytorch": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "matplotlib": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "seaborn": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "visualisa": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "avancée": {
+      "python_programming.txt": 0.06323349541817883
+    },
+    "tkinter": {
+      "python_tkinter.txt": 0.37237502857371974
+    },
+    "développer": {
+      "python_tkinter.txt": 0.37237502857371974
+    },
+    "graph": {
+      "python_tkinter.txt": 0.37237502857371974
+    },
+    "bureau": {
+      "python_tkinter.txt": 0.37237502857371974
+    },
+    "rapport": {
+      "rapport_base_donnees.html": 0.10473047678635868
+    },
+    "informa": {
+      "rapport_base_donnees.html": 0.10473047678635868
+    },
+    "cruciale": {
+      "rapport_base_donnees.html": 0.10473047678635868
+    },
+    "optimiser": {
+      "rapport_base_donnees.html": 0.10473047678635868
+    },
+    "vitesse": {
+      "rapport_base_donnees.html": 0.10473047678635868
+    },
+    "gro": {
+      "rapport_base_donnees.html": 0.10473047678635868
+    },
+    "volume": {
+      "rapport_base_donnees.html": 0.10473047678635868
+    },
+    "pass": {
+      "rapport_base_donnees.html": 0.10473047678635868
+    },
+    "recommandé": {
+      "rapport_base_donnees.html": 0.10473047678635868
+    },
+    "horizontale": {
+      "rapport_base_donnees.html": 0.10473047678635868
+    },
+    "distant": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "tcp": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "internet": {
+      "reseaux_informatiques.txt": 0.055583210359534216,
+      "securite_informatique.txt": 0.05079155429405713
+    },
+    "dns": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "traduit": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "nom": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "adresse": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "numér": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "navig": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "locaal": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "lan": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "technologie": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "ethernet": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "wifi": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "firewall": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "protègent": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "contre": {
+      "reseaux_informatiques.txt": 0.055583210359534216,
+      "securite_informatique.txt": 0.05079155429405713
+    },
+    "intrusion": {
+      "reseaux_informatiques.txt": 0.055583210359534216,
+      "securite_informatique.txt": 0.05079155429405713
+    },
+    "malveillante": {
+      "reseaux_informatiques.txt": 0.055583210359534216,
+      "securite_informatique.txt": 0.05079155429405713
+    },
+    "réseau": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "inclut": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "chiffre": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "authentific": {
+      "reseaux_informatiques.txt": 0.055583210359534216,
+      "securite_informatique.txt": 0.05079155429405713
+    },
+    "accè": {
+      "reseaux_informatiques.txt": 0.055583210359534216,
+      "securite_informatique.txt": 0.05079155429405713
+    },
+    "rout": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "acheminer": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "paquet": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "leur": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "destin": {
+      "reseaux_informatiques.txt": 0.06323349541817883
+    },
+    "cryptographie": {
+      "securite_informatique.txt": 0.17334699606017986
+    },
+    "protège": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "symétr": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "seule": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "clé": {
+      "securite_informatique.txt": 0.11556466404011992
+    },
+    "chiffrer": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "déchiffrer": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "asymétr": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "paire": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "publ": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "privée": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "rsa": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "ssl": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "tls": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "sécurisent": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "communica": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "menacent": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "multi": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "fact": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "renforce": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "audit": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "test": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "pénétr": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "identifient": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "vulnérabil": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "rgpd": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "impose": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "obliga": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "personnelle": {
+      "securite_informatique.txt": 0.05778233202005996
+    },
+    "facilite": {
+      "spring_boot.txt": 0.3351375257163478
+    },
+    "cré": {
+      "spring_boot.txt": 0.3351375257163478
+    },
+    "robuste": {
+      "spring_boot.txt": 0.3351375257163478
+    },
+    "dépend": {
+      "spring_boot.txt": 0.3351375257163478
+    },
+    "annota": {
+      "spring_boot.txt": 0.3351375257163478
+    }
+  },
+  "tf_brut": {
+    "algorithmes_tri.txt": {
+      "algorithme": 3,
+      "tri": 5,
+      "complex": 4,
+      "algorithm": 2,
+      "organisent": 1,
+      "élé": 1,
+      "collec": 2,
+      "selon": 1,
+      "ordre": 1,
+      "défini": 1,
+      "bulle": 1,
+      "temporelle": 1,
+      "adapté": 1,
+      "petite": 1,
+      "rapide": 1,
+      "quicksort": 1,
+      "moyenne": 1,
+      "log": 2,
+      "utilisé": 1,
+      "prat": 1,
+      "fusion": 1,
+      "mergesort": 1,
+      "stable": 1,
+      "garantit": 1,
+      "pire": 1,
+      "cas": 1,
+      "structure": 1,
+      "donnée": 1,
+      "comme": 1,
+      "arbre": 1,
+      "binaire": 1,
+      "recherche": 1,
+      "permettent": 1,
+      "opéra": 1,
+      "efficace": 1,
+      "mesure": 1,
+      "efficac": 1,
+      "temp": 1,
+      "espace": 1,
+      "mémoire": 1,
+      "not": 1,
+      "big": 1,
+      "permet": 1,
+      "comparer": 1,
+      "indépendam": 1,
+      "matériel": 1
+    },
+    "angular_intro.txt": {
+      "framework": 1,
+      "angular": 1,
+      "permet": 1,
+      "bâtir": 1,
+      "interface": 1,
+      "web": 1,
+      "dynam": 1,
+      "composant": 1,
+      "service": 1
+    },
+    "api_rest.txt": {
+      "api": 1,
+      "rest": 1,
+      "utilise": 1,
+      "méthode": 1,
+      "http": 1,
+      "comme": 1,
+      "get": 1,
+      "post": 1,
+      "put": 1,
+      "delete": 1,
+      "échanger": 1,
+      "donnée": 1,
+      "json": 1
+    },
+    "article_securite.html": {
+      "cyber": 1,
+      "sécur": 2,
+      "protec": 1,
+      "donnée": 1,
+      "devenue": 1,
+      "prior": 1,
+      "entreprise": 1,
+      "tunisie": 1,
+      "monde": 1,
+      "attaque": 1,
+      "type": 1,
+      "sql": 1,
+      "injec": 1,
+      "cros": 1,
+      "site": 1,
+      "script": 1,
+      "xss": 1,
+      "restent": 1,
+      "menace": 1,
+      "majeure": 1,
+      "applica": 1,
+      "web": 1,
+      "mal": 1,
+      "sécurisée": 1,
+      "aut": 1,
+      "expert": 1,
+      "isi": 1,
+      "kef": 1
+    },
+    "bases_de_donnees.txt": {
+      "système": 1,
+      "ges": 1,
+      "base": 4,
+      "donnée": 6,
+      "relationnelle": 2,
+      "utilisent": 1,
+      "sql": 1,
+      "stocker": 1,
+      "interroger": 1,
+      "structurée": 1,
+      "mysql": 1,
+      "postgresql": 1,
+      "oracle": 1,
+      "sgbd": 1,
+      "populaire": 1,
+      "utilisé": 1,
+      "entreprise": 1,
+      "nosql": 1,
+      "comme": 1,
+      "mongodb": 1,
+      "redi": 1,
+      "offrent": 1,
+      "flexibil": 1,
+      "scalabil": 1,
+      "grande": 1,
+      "volumétrie": 1,
+      "transac": 1,
+      "acid": 1,
+      "garantissent": 1,
+      "cohérence": 1,
+      "intégr": 1,
+      "index": 1,
+      "améliore": 1,
+      "considérable": 1,
+      "perform": 1,
+      "requête": 1,
+      "normalis": 1,
+      "réduit": 1,
+      "redond": 1,
+      "jointure": 1,
+      "permettent": 1,
+      "combiner": 1,
+      "provenant": 1,
+      "plusi": 1,
+      "table": 1
+    },
+    "cours_developpement_web.html": {
+      "cour": 1,
+      "développe": 3,
+      "web": 3,
+      "introduc": 1,
+      "repose": 1,
+      "troi": 1,
+      "pilier": 1,
+      "html": 1,
+      "structure": 1,
+      "css": 1,
+      "style": 1,
+      "javascript": 1,
+      "interactiv": 1,
+      "frontend": 1,
+      "angular": 1,
+      "react": 1,
+      "vue": 1,
+      "backend": 1,
+      "node": 1,
+      "spr": 1,
+      "boot": 1,
+      "php": 1,
+      "bon": 1,
+      "développ": 1,
+      "doit": 1,
+      "maîtriser": 1,
+      "protocole": 1,
+      "http": 1,
+      "navigat": 1
+    },
+    "developpement_web.txt": {
+      "développe": 3,
+      "web": 3,
+      "moderne": 1,
+      "framework": 2,
+      "utilise": 1,
+      "html": 1,
+      "css": 1,
+      "javascript": 2,
+      "créer": 1,
+      "site": 1,
+      "interactif": 1,
+      "responsif": 1,
+      "frontend": 2,
+      "react": 1,
+      "vue": 1,
+      "angular": 1,
+      "facilitent": 2,
+      "interface": 1,
+      "utilisat": 1,
+      "complexe": 1,
+      "node": 1,
+      "permet": 1,
+      "utiliser": 1,
+      "côté": 1,
+      "serv": 1,
+      "perform": 1,
+      "élevée": 1,
+      "api": 1,
+      "rest": 1,
+      "graphql": 1,
+      "permettent": 1,
+      "communic": 1,
+      "backend": 1,
+      "git": 1,
+      "essentiel": 1,
+      "ges": 1,
+      "version": 1,
+      "code": 1,
+      "source": 1,
+      "équipe": 1,
+      "docker": 1,
+      "kubernete": 1,
+      "déploie": 1,
+      "scalabil": 1,
+      "applica": 2,
+      "base": 1,
+      "donnée": 2,
+      "relationnelle": 1,
+      "nosql": 1,
+      "stockent": 1
+    },
+    "documentation_api.html": {
+      "document": 1,
+      "api": 3,
+      "guide": 1,
+      "restful": 1,
+      "rest": 1,
+      "permet": 1,
+      "communic": 1,
+      "client": 1,
+      "serv": 2,
+      "via": 1,
+      "méthode": 1,
+      "standard": 1,
+      "code": 1,
+      "réponse": 1,
+      "http": 1,
+      "courant": 1,
+      "succè": 1,
+      "ressource": 1,
+      "non": 1,
+      "trouvée": 1,
+      "err": 1,
+      "interne": 1
+    },
+    "fiche_methode_agile.html": {
+      "body": 1,
+      "font": 1,
+      "family": 1,
+      "san": 1,
+      "serif": 1,
+      "méthodologie": 1,
+      "scrum": 3,
+      "framework": 1,
+      "méthode": 1,
+      "agile": 1,
+      "organise": 1,
+      "travail": 1,
+      "cycle": 1,
+      "appelé": 1,
+      "sprint": 1,
+      "rôle": 1,
+      "principaal": 1,
+      "product": 1,
+      "owner": 1,
+      "master": 1,
+      "équipe": 1,
+      "développe": 1,
+      "réunion": 1,
+      "quotidienne": 1,
+      "daily": 1,
+      "stand": 1,
+      "permet": 1,
+      "synchroniser": 1,
+      "avance": 1,
+      "projet": 1
+    },
+    "git_version.txt": {
+      "git": 1,
+      "système": 1,
+      "contrôle": 1,
+      "ver": 1,
+      "essentiel": 1,
+      "collabor": 1,
+      "développ": 1,
+      "suivi": 1,
+      "code": 1
+    },
+    "introduction_ia.txt": {
+      "introduc": 1,
+      "intelligence": 3,
+      "artificielle": 2,
+      "domaine": 3,
+      "informat": 1,
+      "vise": 1,
+      "créer": 1,
+      "machine": 2,
+      "capable": 1,
+      "simuler": 2,
+      "humaine": 1,
+      "learn": 2,
+      "deep": 1,
+      "réseaal": 1,
+      "neurone": 1,
+      "artificiel": 1,
+      "inspirent": 1,
+      "cerveau": 1,
+      "humain": 2,
+      "utilisée": 1,
+      "nombreal": 1,
+      "santé": 1,
+      "transport": 1,
+      "fin": 1,
+      "éduc": 1,
+      "loisir": 1,
+      "algorithme": 1,
+      "apprentiss": 1,
+      "automat": 1,
+      "permettent": 1,
+      "ordinat": 1,
+      "apprendre": 1,
+      "partir": 1,
+      "donnée": 1,
+      "san": 1,
+      "explicite": 1,
+      "programmé": 1,
+      "système": 1,
+      "expert": 1,
+      "utilisent": 1,
+      "règle": 1,
+      "log": 1,
+      "raisonne": 1
+    },
+    "java_exceptions.txt": {
+      "ges": 1,
+      "excep": 1,
+      "java": 1,
+      "utilise": 1,
+      "bloc": 1,
+      "try": 1,
+      "catch": 1,
+      "capturer": 1,
+      "err": 1,
+      "exécu": 1
+    },
+    "java_poo.txt": {
+      "concept": 1,
+      "programm": 1,
+      "orientée": 1,
+      "objet": 1,
+      "java": 1,
+      "incluent": 1,
+      "hérit": 1,
+      "encapsul": 1,
+      "polymorph": 1
+    },
+    "machine_learning.txt": {
+      "machine": 2,
+      "learn": 2,
+      "algorithme": 3,
+      "apprentiss": 1,
+      "branche": 1,
+      "intelligence": 1,
+      "artificielle": 1,
+      "permet": 2,
+      "système": 1,
+      "apprendre": 1,
+      "automatique": 1,
+      "partir": 1,
+      "donnée": 3,
+      "supervisé": 2,
+      "utilisent": 1,
+      "étiquetée": 1,
+      "entraîne": 1,
+      "non": 1,
+      "découvrent": 1,
+      "structure": 1,
+      "cachée": 1,
+      "classific": 1,
+      "régres": 1,
+      "cluster": 1,
+      "tâche": 1,
+      "fondamentale": 1,
+      "forêt": 1,
+      "aléatoire": 1,
+      "svm": 1,
+      "réseaal": 1,
+      "neurone": 1,
+      "méthode": 1,
+      "populaire": 1,
+      "évalu": 1,
+      "modèle": 2,
+      "utilise": 1,
+      "métr": 1,
+      "comme": 1,
+      "préci": 1,
+      "rappel": 1,
+      "score": 1,
+      "valid": 1,
+      "croisée": 1,
+      "estimer": 1,
+      "perform": 1,
+      "réelle": 1
+    },
+    "python_programming.txt": {
+      "guide": 1,
+      "complet": 1,
+      "python": 5,
+      "data": 2,
+      "science": 2,
+      "lang": 1,
+      "programm": 2,
+      "puissant": 1,
+      "donnée": 2,
+      "apprentiss": 1,
+      "automat": 1,
+      "bibliothèque": 1,
+      "comme": 1,
+      "numpy": 1,
+      "panda": 1,
+      "scikit": 1,
+      "learn": 3,
+      "essentielle": 1,
+      "simple": 1,
+      "lisible": 1,
+      "portable": 1,
+      "supporte": 1,
+      "orientée": 1,
+      "objet": 1,
+      "fonctionnelle": 1,
+      "scientist": 1,
+      "utilisent": 1,
+      "analyse": 1,
+      "visualis": 1,
+      "développe": 1,
+      "modèle": 1,
+      "machine": 1,
+      "tensorflow": 1,
+      "pytorch": 1,
+      "framework": 1,
+      "populaire": 1,
+      "deep": 1,
+      "matplotlib": 1,
+      "seaborn": 1,
+      "permettent": 1,
+      "créer": 1,
+      "visualisa": 1,
+      "avancée": 1
+    },
+    "python_tkinter.txt": {
+      "bibliothèque": 1,
+      "tkinter": 1,
+      "python": 1,
+      "utilisée": 1,
+      "développer": 1,
+      "interface": 1,
+      "graph": 1,
+      "bureau": 1,
+      "simple": 1
+    },
+    "rapport_base_donnees.html": {
+      "rapport": 1,
+      "système": 1,
+      "ges": 2,
+      "base": 2,
+      "donnée": 4,
+      "relationnelle": 1,
+      "comme": 1,
+      "oracle": 1,
+      "mysql": 1,
+      "utilisent": 1,
+      "lang": 1,
+      "sql": 1,
+      "informa": 1,
+      "index": 1,
+      "cruciale": 1,
+      "optimiser": 1,
+      "vitesse": 1,
+      "requête": 1,
+      "gro": 1,
+      "volume": 1,
+      "pass": 1,
+      "nosql": 1,
+      "recommandé": 1,
+      "non": 1,
+      "structurée": 1,
+      "scalabil": 1,
+      "horizontale": 1
+    },
+    "reseaux_informatiques.txt": {
+      "réseaal": 4,
+      "informat": 2,
+      "protocole": 2,
+      "communic": 2,
+      "permettent": 2,
+      "ordinat": 1,
+      "distant": 1,
+      "tcp": 1,
+      "base": 1,
+      "fondamentale": 1,
+      "internet": 1,
+      "dns": 1,
+      "traduit": 1,
+      "nom": 1,
+      "domaine": 1,
+      "adresse": 1,
+      "numér": 1,
+      "http": 2,
+      "navig": 1,
+      "web": 1,
+      "locaal": 1,
+      "lan": 1,
+      "utilisent": 1,
+      "technologie": 1,
+      "ethernet": 1,
+      "wifi": 1,
+      "firewall": 1,
+      "protègent": 1,
+      "contre": 1,
+      "intrusion": 1,
+      "malveillante": 1,
+      "sécur": 1,
+      "réseau": 1,
+      "inclut": 1,
+      "chiffre": 1,
+      "authentific": 1,
+      "contrôle": 1,
+      "accè": 1,
+      "rout": 1,
+      "permet": 1,
+      "acheminer": 1,
+      "paquet": 1,
+      "donnée": 1,
+      "leur": 1,
+      "destin": 1
+    },
+    "securite_informatique.txt": {
+      "sécur": 4,
+      "informat": 2,
+      "cryptographie": 3,
+      "protège": 1,
+      "système": 1,
+      "contre": 1,
+      "attaque": 2,
+      "malveillante": 1,
+      "intrusion": 1,
+      "symétr": 1,
+      "utilise": 2,
+      "seule": 1,
+      "clé": 2,
+      "chiffrer": 1,
+      "déchiffrer": 1,
+      "donnée": 2,
+      "asymétr": 1,
+      "paire": 1,
+      "publ": 1,
+      "privée": 1,
+      "rsa": 1,
+      "ssl": 1,
+      "tls": 1,
+      "sécurisent": 1,
+      "communica": 1,
+      "internet": 1,
+      "injec": 1,
+      "sql": 1,
+      "xss": 1,
+      "menacent": 1,
+      "applica": 1,
+      "web": 1,
+      "authentific": 1,
+      "multi": 1,
+      "fact": 1,
+      "renforce": 1,
+      "accè": 1,
+      "utilisat": 1,
+      "audit": 1,
+      "test": 1,
+      "pénétr": 1,
+      "identifient": 1,
+      "vulnérabil": 1,
+      "rgpd": 1,
+      "impose": 1,
+      "obliga": 1,
+      "protec": 1,
+      "personnelle": 1
+    },
+    "spring_boot.txt": {
+      "spr": 1,
+      "boot": 1,
+      "facilite": 1,
+      "cré": 1,
+      "applica": 1,
+      "java": 1,
+      "robuste": 1,
+      "injec": 1,
+      "dépend": 1,
+      "annota": 1
+    }
+  },
+  "idf": {
+    "algorithme": 2.6582280766035327,
+    "tri": 3.3513752571634776,
+    "complex": 3.3513752571634776,
+    "algorithm": 3.3513752571634776,
+    "organisent": 3.3513752571634776,
+    "élé": 3.3513752571634776,
+    "collec": 3.3513752571634776,
+    "selon": 3.3513752571634776,
+    "ordre": 3.3513752571634776,
+    "défini": 3.3513752571634776,
+    "bulle": 3.3513752571634776,
+    "temporelle": 3.3513752571634776,
+    "adapté": 3.3513752571634776,
+    "petite": 3.3513752571634776,
+    "rapide": 3.3513752571634776,
+    "quicksort": 3.3513752571634776,
+    "moyenne": 3.3513752571634776,
+    "log": 2.9459101490553135,
+    "utilisé": 2.9459101490553135,
+    "prat": 3.3513752571634776,
+    "fusion": 3.3513752571634776,
+    "mergesort": 3.3513752571634776,
+    "stable": 3.3513752571634776,
+    "garantit": 3.3513752571634776,
+    "pire": 3.3513752571634776,
+    "cas": 3.3513752571634776,
+    "structure": 2.6582280766035327,
+    "donnée": 1.5596157879354227,
+    "comme": 2.09861228866811,
+    "arbre": 3.3513752571634776,
+    "binaire": 3.3513752571634776,
+    "recherche": 3.3513752571634776,
+    "permettent": 2.09861228866811,
+    "opéra": 3.3513752571634776,
+    "efficace": 3.3513752571634776,
+    "mesure": 3.3513752571634776,
+    "efficac": 3.3513752571634776,
+    "temp": 3.3513752571634776,
+    "espace": 3.3513752571634776,
+    "mémoire": 3.3513752571634776,
+    "not": 3.3513752571634776,
+    "big": 3.3513752571634776,
+    "permet": 1.965080896043587,
+    "comparer": 3.3513752571634776,
+    "indépendam": 3.3513752571634776,
+    "matériel": 3.3513752571634776,
+    "framework": 2.435084525289323,
+    "angular": 2.6582280766035327,
+    "bâtir": 3.3513752571634776,
+    "interface": 2.6582280766035327,
+    "web": 2.09861228866811,
+    "dynam": 3.3513752571634776,
+    "composant": 3.3513752571634776,
+    "service": 3.3513752571634776,
+    "api": 2.6582280766035327,
+    "rest": 2.6582280766035327,
+    "utilise": 2.252762968495368,
+    "méthode": 2.435084525289323,
+    "http": 2.435084525289323,
+    "get": 3.3513752571634776,
+    "post": 3.3513752571634776,
+    "put": 3.3513752571634776,
+    "delete": 3.3513752571634776,
+    "échanger": 3.3513752571634776,
+    "json": 3.3513752571634776,
+    "cyber": 3.3513752571634776,
+    "sécur": 2.6582280766035327,
+    "protec": 2.9459101490553135,
+    "devenue": 3.3513752571634776,
+    "prior": 3.3513752571634776,
+    "entreprise": 2.9459101490553135,
+    "tunisie": 3.3513752571634776,
+    "monde": 3.3513752571634776,
+    "attaque": 2.9459101490553135,
+    "type": 3.3513752571634776,
+    "sql": 2.435084525289323,
+    "injec": 2.6582280766035327,
+    "cros": 3.3513752571634776,
+    "site": 2.9459101490553135,
+    "script": 3.3513752571634776,
+    "xss": 2.9459101490553135,
+    "restent": 3.3513752571634776,
+    "menace": 3.3513752571634776,
+    "majeure": 3.3513752571634776,
+    "applica": 2.435084525289323,
+    "mal": 3.3513752571634776,
+    "sécurisée": 3.3513752571634776,
+    "aut": 3.3513752571634776,
+    "expert": 2.9459101490553135,
+    "isi": 3.3513752571634776,
+    "kef": 3.3513752571634776,
+    "système": 2.09861228866811,
+    "ges": 2.435084525289323,
+    "base": 2.435084525289323,
+    "relationnelle": 2.6582280766035327,
+    "utilisent": 2.09861228866811,
+    "stocker": 3.3513752571634776,
+    "interroger": 3.3513752571634776,
+    "structurée": 2.9459101490553135,
+    "mysql": 2.9459101490553135,
+    "postgresql": 3.3513752571634776,
+    "oracle": 2.9459101490553135,
+    "sgbd": 3.3513752571634776,
+    "populaire": 2.6582280766035327,
+    "nosql": 2.6582280766035327,
+    "mongodb": 3.3513752571634776,
+    "redi": 3.3513752571634776,
+    "offrent": 3.3513752571634776,
+    "flexibil": 3.3513752571634776,
+    "scalabil": 2.6582280766035327,
+    "grande": 3.3513752571634776,
+    "volumétrie": 3.3513752571634776,
+    "transac": 3.3513752571634776,
+    "acid": 3.3513752571634776,
+    "garantissent": 3.3513752571634776,
+    "cohérence": 3.3513752571634776,
+    "intégr": 3.3513752571634776,
+    "index": 2.9459101490553135,
+    "améliore": 3.3513752571634776,
+    "considérable": 3.3513752571634776,
+    "perform": 2.6582280766035327,
+    "requête": 2.9459101490553135,
+    "normalis": 3.3513752571634776,
+    "réduit": 3.3513752571634776,
+    "redond": 3.3513752571634776,
+    "jointure": 3.3513752571634776,
+    "combiner": 3.3513752571634776,
+    "provenant": 3.3513752571634776,
+    "plusi": 3.3513752571634776,
+    "table": 3.3513752571634776,
+    "cour": 3.3513752571634776,
+    "développe": 2.435084525289323,
+    "introduc": 2.9459101490553135,
+    "repose": 3.3513752571634776,
+    "troi": 3.3513752571634776,
+    "pilier": 3.3513752571634776,
+    "html": 2.9459101490553135,
+    "css": 2.9459101490553135,
+    "style": 3.3513752571634776,
+    "javascript": 2.9459101490553135,
+    "interactiv": 3.3513752571634776,
+    "frontend": 2.9459101490553135,
+    "react": 2.9459101490553135,
+    "vue": 2.9459101490553135,
+    "backend": 2.9459101490553135,
+    "node": 2.9459101490553135,
+    "spr": 2.9459101490553135,
+    "boot": 2.9459101490553135,
+    "php": 3.3513752571634776,
+    "bon": 3.3513752571634776,
+    "développ": 2.9459101490553135,
+    "doit": 3.3513752571634776,
+    "maîtriser": 3.3513752571634776,
+    "protocole": 2.9459101490553135,
+    "navigat": 3.3513752571634776,
+    "moderne": 3.3513752571634776,
+    "créer": 2.6582280766035327,
+    "interactif": 3.3513752571634776,
+    "responsif": 3.3513752571634776,
+    "facilitent": 3.3513752571634776,
+    "utilisat": 2.9459101490553135,
+    "complexe": 3.3513752571634776,
+    "utiliser": 3.3513752571634776,
+    "côté": 3.3513752571634776,
+    "serv": 2.9459101490553135,
+    "élevée": 3.3513752571634776,
+    "graphql": 3.3513752571634776,
+    "communic": 2.6582280766035327,
+    "git": 2.9459101490553135,
+    "essentiel": 2.9459101490553135,
+    "version": 3.3513752571634776,
+    "code": 2.6582280766035327,
+    "source": 3.3513752571634776,
+    "équipe": 2.9459101490553135,
+    "docker": 3.3513752571634776,
+    "kubernete": 3.3513752571634776,
+    "déploie": 3.3513752571634776,
+    "stockent": 3.3513752571634776,
+    "document": 3.3513752571634776,
+    "guide": 2.9459101490553135,
+    "restful": 3.3513752571634776,
+    "client": 3.3513752571634776,
+    "via": 3.3513752571634776,
+    "standard": 3.3513752571634776,
+    "réponse": 3.3513752571634776,
+    "courant": 3.3513752571634776,
+    "succè": 3.3513752571634776,
+    "ressource": 3.3513752571634776,
+    "non": 2.6582280766035327,
+    "trouvée": 3.3513752571634776,
+    "err": 2.9459101490553135,
+    "interne": 3.3513752571634776,
+    "body": 3.3513752571634776,
+    "font": 3.3513752571634776,
+    "family": 3.3513752571634776,
+    "san": 2.9459101490553135,
+    "serif": 3.3513752571634776,
+    "méthodologie": 3.3513752571634776,
+    "scrum": 3.3513752571634776,
+    "agile": 3.3513752571634776,
+    "organise": 3.3513752571634776,
+    "travail": 3.3513752571634776,
+    "cycle": 3.3513752571634776,
+    "appelé": 3.3513752571634776,
+    "sprint": 3.3513752571634776,
+    "rôle": 3.3513752571634776,
+    "principaal": 3.3513752571634776,
+    "product": 3.3513752571634776,
+    "owner": 3.3513752571634776,
+    "master": 3.3513752571634776,
+    "réunion": 3.3513752571634776,
+    "quotidienne": 3.3513752571634776,
+    "daily": 3.3513752571634776,
+    "stand": 3.3513752571634776,
+    "synchroniser": 3.3513752571634776,
+    "avance": 3.3513752571634776,
+    "projet": 3.3513752571634776,
+    "contrôle": 2.9459101490553135,
+    "ver": 3.3513752571634776,
+    "collabor": 3.3513752571634776,
+    "suivi": 3.3513752571634776,
+    "intelligence": 2.9459101490553135,
+    "artificielle": 2.9459101490553135,
+    "domaine": 2.9459101490553135,
+    "informat": 2.6582280766035327,
+    "vise": 3.3513752571634776,
+    "machine": 2.6582280766035327,
+    "capable": 3.3513752571634776,
+    "simuler": 3.3513752571634776,
+    "humaine": 3.3513752571634776,
+    "learn": 2.6582280766035327,
+    "deep": 2.9459101490553135,
+    "réseaal": 2.6582280766035327,
+    "neurone": 2.9459101490553135,
+    "artificiel": 3.3513752571634776,
+    "inspirent": 3.3513752571634776,
+    "cerveau": 3.3513752571634776,
+    "humain": 3.3513752571634776,
+    "utilisée": 2.9459101490553135,
+    "nombreal": 3.3513752571634776,
+    "santé": 3.3513752571634776,
+    "transport": 3.3513752571634776,
+    "fin": 3.3513752571634776,
+    "éduc": 3.3513752571634776,
+    "loisir": 3.3513752571634776,
+    "apprentiss": 2.6582280766035327,
+    "automat": 2.9459101490553135,
+    "ordinat": 2.9459101490553135,
+    "apprendre": 2.9459101490553135,
+    "partir": 2.9459101490553135,
+    "explicite": 3.3513752571634776,
+    "programmé": 3.3513752571634776,
+    "règle": 3.3513752571634776,
+    "raisonne": 3.3513752571634776,
+    "excep": 3.3513752571634776,
+    "java": 2.6582280766035327,
+    "bloc": 3.3513752571634776,
+    "try": 3.3513752571634776,
+    "catch": 3.3513752571634776,
+    "capturer": 3.3513752571634776,
+    "exécu": 3.3513752571634776,
+    "concept": 3.3513752571634776,
+    "programm": 2.9459101490553135,
+    "orientée": 2.9459101490553135,
+    "objet": 2.9459101490553135,
+    "incluent": 3.3513752571634776,
+    "hérit": 3.3513752571634776,
+    "encapsul": 3.3513752571634776,
+    "polymorph": 3.3513752571634776,
+    "branche": 3.3513752571634776,
+    "automatique": 3.3513752571634776,
+    "supervisé": 3.3513752571634776,
+    "étiquetée": 3.3513752571634776,
+    "entraîne": 3.3513752571634776,
+    "découvrent": 3.3513752571634776,
+    "cachée": 3.3513752571634776,
+    "classific": 3.3513752571634776,
+    "régres": 3.3513752571634776,
+    "cluster": 3.3513752571634776,
+    "tâche": 3.3513752571634776,
+    "fondamentale": 2.9459101490553135,
+    "forêt": 3.3513752571634776,
+    "aléatoire": 3.3513752571634776,
+    "svm": 3.3513752571634776,
+    "évalu": 3.3513752571634776,
+    "modèle": 2.9459101490553135,
+    "métr": 3.3513752571634776,
+    "préci": 3.3513752571634776,
+    "rappel": 3.3513752571634776,
+    "score": 3.3513752571634776,
+    "valid": 3.3513752571634776,
+    "croisée": 3.3513752571634776,
+    "estimer": 3.3513752571634776,
+    "réelle": 3.3513752571634776,
+    "complet": 3.3513752571634776,
+    "python": 2.9459101490553135,
+    "data": 3.3513752571634776,
+    "science": 3.3513752571634776,
+    "lang": 2.9459101490553135,
+    "puissant": 3.3513752571634776,
+    "bibliothèque": 2.9459101490553135,
+    "numpy": 3.3513752571634776,
+    "panda": 3.3513752571634776,
+    "scikit": 3.3513752571634776,
+    "essentielle": 3.3513752571634776,
+    "simple": 2.9459101490553135,
+    "lisible": 3.3513752571634776,
+    "portable": 3.3513752571634776,
+    "supporte": 3.3513752571634776,
+    "fonctionnelle": 3.3513752571634776,
+    "scientist": 3.3513752571634776,
+    "analyse": 3.3513752571634776,
+    "visualis": 3.3513752571634776,
+    "tensorflow": 3.3513752571634776,
+    "pytorch": 3.3513752571634776,
+    "matplotlib": 3.3513752571634776,
+    "seaborn": 3.3513752571634776,
+    "visualisa": 3.3513752571634776,
+    "avancée": 3.3513752571634776,
+    "tkinter": 3.3513752571634776,
+    "développer": 3.3513752571634776,
+    "graph": 3.3513752571634776,
+    "bureau": 3.3513752571634776,
+    "rapport": 3.3513752571634776,
+    "informa": 3.3513752571634776,
+    "cruciale": 3.3513752571634776,
+    "optimiser": 3.3513752571634776,
+    "vitesse": 3.3513752571634776,
+    "gro": 3.3513752571634776,
+    "volume": 3.3513752571634776,
+    "pass": 3.3513752571634776,
+    "recommandé": 3.3513752571634776,
+    "horizontale": 3.3513752571634776,
+    "distant": 3.3513752571634776,
+    "tcp": 3.3513752571634776,
+    "internet": 2.9459101490553135,
+    "dns": 3.3513752571634776,
+    "traduit": 3.3513752571634776,
+    "nom": 3.3513752571634776,
+    "adresse": 3.3513752571634776,
+    "numér": 3.3513752571634776,
+    "navig": 3.3513752571634776,
+    "locaal": 3.3513752571634776,
+    "lan": 3.3513752571634776,
+    "technologie": 3.3513752571634776,
+    "ethernet": 3.3513752571634776,
+    "wifi": 3.3513752571634776,
+    "firewall": 3.3513752571634776,
+    "protègent": 3.3513752571634776,
+    "contre": 2.9459101490553135,
+    "intrusion": 2.9459101490553135,
+    "malveillante": 2.9459101490553135,
+    "réseau": 3.3513752571634776,
+    "inclut": 3.3513752571634776,
+    "chiffre": 3.3513752571634776,
+    "authentific": 2.9459101490553135,
+    "accè": 2.9459101490553135,
+    "rout": 3.3513752571634776,
+    "acheminer": 3.3513752571634776,
+    "paquet": 3.3513752571634776,
+    "leur": 3.3513752571634776,
+    "destin": 3.3513752571634776,
+    "cryptographie": 3.3513752571634776,
+    "protège": 3.3513752571634776,
+    "symétr": 3.3513752571634776,
+    "seule": 3.3513752571634776,
+    "clé": 3.3513752571634776,
+    "chiffrer": 3.3513752571634776,
+    "déchiffrer": 3.3513752571634776,
+    "asymétr": 3.3513752571634776,
+    "paire": 3.3513752571634776,
+    "publ": 3.3513752571634776,
+    "privée": 3.3513752571634776,
+    "rsa": 3.3513752571634776,
+    "ssl": 3.3513752571634776,
+    "tls": 3.3513752571634776,
+    "sécurisent": 3.3513752571634776,
+    "communica": 3.3513752571634776,
+    "menacent": 3.3513752571634776,
+    "multi": 3.3513752571634776,
+    "fact": 3.3513752571634776,
+    "renforce": 3.3513752571634776,
+    "audit": 3.3513752571634776,
+    "test": 3.3513752571634776,
+    "pénétr": 3.3513752571634776,
+    "identifient": 3.3513752571634776,
+    "vulnérabil": 3.3513752571634776,
+    "rgpd": 3.3513752571634776,
+    "impose": 3.3513752571634776,
+    "obliga": 3.3513752571634776,
+    "personnelle": 3.3513752571634776,
+    "facilite": 3.3513752571634776,
+    "cré": 3.3513752571634776,
+    "robuste": 3.3513752571634776,
+    "dépend": 3.3513752571634776,
+    "annota": 3.3513752571634776
+  },
+  "documents": [
+    "algorithmes_tri.txt",
+    "angular_intro.txt",
+    "api_rest.txt",
+    "article_securite.html",
+    "bases_de_donnees.txt",
+    "cours_developpement_web.html",
+    "developpement_web.txt",
+    "documentation_api.html",
+    "fiche_methode_agile.html",
+    "git_version.txt",
+    "introduction_ia.txt",
+    "java_exceptions.txt",
+    "java_poo.txt",
+    "machine_learning.txt",
+    "python_programming.txt",
+    "python_tkinter.txt",
+    "rapport_base_donnees.html",
+    "reseaux_informatiques.txt",
+    "securite_informatique.txt",
+    "spring_boot.txt"
+  ]
+}

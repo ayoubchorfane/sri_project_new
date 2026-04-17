@@ -1,0 +1,1 @@
+Une API REST utilise les méthodes HTTP comme GET, POST, PUT et DELETE pour échanger des données JSON.

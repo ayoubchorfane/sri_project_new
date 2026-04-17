@@ -1,0 +1,1 @@
+Git est un système de contrôle de version essentiel pour la collaboration entre développeurs et le suivi du code.

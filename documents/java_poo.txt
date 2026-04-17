@@ -1,0 +1,1 @@
+Les concepts de la programmation orientée objet en Java incluent l'héritage, l'encapsulation et le polymorphisme.
